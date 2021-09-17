@@ -1,3 +1,3 @@
 Welcome to the READCOM_Gallery wiki!
 
-[REST API](REST API)
+[REST API](https://github.com/Zoomicon/READCOM_Gallery/wiki/REST-API)
