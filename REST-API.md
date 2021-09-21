@@ -9,7 +9,7 @@ https://api.github.com/repos/zoomicon/READCOM_Gallery/git/trees/5c17122fdc88a1a7
 * List Gallery/Assets/Audio:
 https://api.github.com/repos/zoomicon/READCOM_Gallery/git/trees/808435a5b067dde38441688eef204ede54ecd607?recursive=1
 
-* List Gallery/Assets/Graphics:
+* List Gallery/Assets/Images:
 https://api.github.com/repos/zoomicon/READCOM_Gallery/git/trees/bc305d7bbffa07cf2721a6cd7299a0d9730787d1?recursive=1
 
 * List Gallery/Assets/Text:
