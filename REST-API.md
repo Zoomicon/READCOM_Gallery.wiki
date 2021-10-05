@@ -1,6 +1,6 @@
 GitHub REST API use on the Gallery:
 
-* Find SHA (id) of latest commit on master branch at /commit/sha (get the SHA from resulting JSON)
+* Find SHA (id) of main branch at /commit/sha (get the SHA from resulting JSON)
 https://api.github.com/repos/zoomicon/READCOM_Gallery/branches/main
 
 * List Gallery main folders:
