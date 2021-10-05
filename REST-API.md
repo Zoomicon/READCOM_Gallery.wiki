@@ -14,9 +14,9 @@ https://api.github.com/repos/zoomicon/READCOM_Gallery/git/trees/PUT-THE-SHA-HERE
 
 ***
 
-Also see free REST Debugger from https://www.embarcadero.com/free-tools/rest-debugger (has "Copy Components" button to copy Delphi code using TRESTClient etc. components to your clipboard) 
+Can also use the free REST Debugger from https://www.embarcadero.com/free-tools/rest-debugger (has "Copy Components" button to copy Delphi serialized data for using TRESTClient etc. components to your clipboard) 
 
-To get just the latest SHA for main branch using REST Debugger, use
+To get just the latest SHA for main branch using REST Debugger, use:
 
 Request
 
