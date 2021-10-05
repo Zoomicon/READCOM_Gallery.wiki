@@ -14,19 +14,7 @@ https://api.github.com/repos/zoomicon/READCOM_Gallery/git/trees/PUT-THE-SHA-HERE
 
 ***
 
-Can also examine the contents with free REST Debugger from https://www.embarcadero.com/free-tools/rest-debugger (also has "Copy Components" button to copy Delphi code using TRESTClient etc. components to your clipboard) with following settings:
-
-Request
-
-* Method: GET
-* URL: https://api.github.com/repos/zoomicon/READCOM_Gallery/git/trees/PUT-THE-SHA-HERE?recursive=1
-
-Response
-
-* Tabular Data (tab)
-* Use Types: String
-
-*** 
+Also see free REST Debugger from https://www.embarcadero.com/free-tools/rest-debugger (has "Copy Components" button to copy Delphi code using TRESTClient etc. components to your clipboard) 
 
 To get just the latest SHA for main branch using REST Debugger, use
 
@@ -47,3 +35,19 @@ Request Parameters: Add
 Response
 
 * Body (tab)
+
+***
+
+Can get table of all contents (iterative) with REST Debugger with following settings:
+
+Request
+
+* Method: GET
+* JSON Root Element: tree
+* URL: https://api.github.com/repos/zoomicon/READCOM_Gallery/git/trees/PUT-THE-SHA-HERE?recursive=1
+
+Response
+
+* Tabular Data (tab)
+* Use Types: String
+
