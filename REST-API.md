@@ -19,7 +19,7 @@ Can also examine the contents with free REST Debugger from https://www.embarcade
 Request
 
 * Method: GET
-* URL: see above
+* URL: https://api.github.com/repos/zoomicon/READCOM_Gallery/git/trees/PUT-THE-SHA-HERE?recursive=1
 
 Response
 
