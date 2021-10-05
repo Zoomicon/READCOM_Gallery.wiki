@@ -20,5 +20,27 @@ Request
 
 Response
 
-* Tabular Data
+* Tabular Data (tab)
 * Use Types: String
+
+*** 
+
+To just Get the SHA using REST Debugger, use
+
+Request
+
+* Method: GET
+* URL: https://api.github.com/repos/zoomicon/READCOM_Gallery/commits/main
+
+Request/Parameters (tab)
+
+Request Parameters: Add
+
+    * Kind: Header
+    * Name: Accept
+    * Value: application/vnd.github.VERSION.sha
+    * Do not Encode
+
+Response
+
+* Body (tab)
