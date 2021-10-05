@@ -2,7 +2,7 @@
 
     for item with path X in the repository (under master branch), use https://raw.githubusercontent.com/zoomicon/READCOM_Gallery/master/X
 
-    e.g. for Gallery/Assets/Images/Speech%20Bubbles/SpeechBubble-06.svg use https://raw.githubusercontent.com/zoomicon/READCOM_Gallery/master/Gallery/Assets/Images/Speech%20Bubbles/SpeechBubble-06.svg
+    e.g. for Gallery/Assets/Images/Dialogs/Speech%20Bubbles/SpeechBubble-06.svg use https://raw.githubusercontent.com/zoomicon/READCOM_Gallery/master/Gallery/Assets/Images/Dialogs/Speech%20Bubbles/SpeechBubble-06.svg
 
 ***
 
