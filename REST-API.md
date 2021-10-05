@@ -3,7 +3,7 @@ GitHub REST API use on the Gallery:
 * Find SHA (id) of main branch at /commit/commit/sha (get the SHA from resulting JSON)
 https://api.github.com/repos/zoomicon/READCOM_Gallery/branches/main
 
-    or via CURL (since we need to set a custom header):
+    or get just the SHA (id) of main branch via CURL (since we need to set a custom header):
     > curl -s -H "Accept: application/vnd.github.VERSION.sha" "https://api.github.com/repos/zoomicon/READCOM_Gallery/commits/main"
 
 * List Gallery main folders:
