@@ -25,7 +25,7 @@ Response
 
 *** 
 
-To just Get the SHA using REST Debugger, use
+To get just the latest SHA for main branch using REST Debugger, use
 
 Request
 
@@ -44,3 +44,9 @@ Request Parameters: Add
 Response
 
 * Body (tab)
+
+*** 
+
+or via CURL:
+
+> curl -s -H "Accept: application/vnd.github.VERSION.sha" "https://api.github.com/repos/zoomicon/READCOM_Gallery/commits/main"
