@@ -18,3 +18,5 @@
 * Download the whole Gallery Git repository (including the main README and LICENSE files and the Gallery subfolder with the content):
 
     use Code dropdown button at http://github.com/Zoomicon/READCOM_Gallery and select Download ZIP
+
+    ![image](https://user-images.githubusercontent.com/3461504/172534159-2b4691db-7d7b-4734-badd-3f1ed09fa2d4.png)
