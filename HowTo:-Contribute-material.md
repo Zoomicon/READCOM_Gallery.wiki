@@ -10,7 +10,7 @@
 
 3) Fork the [official READ-COM Gallery Git repository](https://github.com/Zoomicon/READCOM_Gallery)
 
-     Press the Fork button at the top-right of the official repository
+    Press the Fork button at the top-right of the official repository
 
     ![image](https://user-images.githubusercontent.com/3461504/181377947-89294271-c120-4f70-999a-ba7019fff560.png)
 
