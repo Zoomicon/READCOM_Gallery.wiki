@@ -20,9 +20,9 @@
 
     Alternatively you can clone your forked repository locally using a Git client application. An easy one that is integrated with GitHub website is the [GitHub Desktop app](https://desktop.github.com/)
 
-  ![image](https://user-images.githubusercontent.com/3461504/181379004-d7763892-de08-4135-9a2c-06b02b3765c3.png)
+    ![image](https://user-images.githubusercontent.com/3461504/181379004-d7763892-de08-4135-9a2c-06b02b3765c3.png)
 
-6) Once you've cloned locally your forked repositor, you can add/delete files and created folders directly under the folder where you cloned your forked repository in your local file system.
+6) Once you've cloned locally your forked repository, you can add/delete files and created folders directly under the folder where you cloned your forked repository in your local file system.
 
     >    Renamed files/folders aren't detected though usually by Git clients (unless they run in the background and monitor the file system constantly for changes) and they have a separate Git rename action (e.g. TortoiseGit client has such). The rename action is also used in such clients to move files between folders: you enter the relative path to where your file will move, e.g. "../test/someImage.png" at a Git rename action would mean that the file you rename will take the someImage.png name goes into a subdirectory - creating it if needed - named test that is a sibling of the file's current folder - this is cause ".." means one level higher in the filesystem. Note the use of "/" instead of "\" for separating folder names in a path. Some Git clients may require that, since Git is of Unix/Linux origin which uses / instead of \.
 
