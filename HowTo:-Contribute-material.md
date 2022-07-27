@@ -18,7 +18,8 @@
 
 5) You can rename (also used to move things around, which will create "folders" as needed), delete and add files to your forked repository directly from the web interface
 
-    Alternatively you can clone your forked repository locally using a Git client application. An easy one that is integrated with GitHub website is the GitHub Desktop app
+    Alternatively you can clone your forked repository locally using a Git client application. An easy one that is integrated with GitHub website is the [GitHub Desktop app](https://desktop.github.com/)
+
 ![image](https://user-images.githubusercontent.com/3461504/181379004-d7763892-de08-4135-9a2c-06b02b3765c3.png)
 
 6) Once you've cloned locally your forked repositor, you can add/delete files and created folders directly under the folder where you cloned your forked repository in your local file system.
