@@ -1,5 +1,3 @@
-# READ-COM Gallery
-
 ![](https://raw.githubusercontent.com/zoomicon/READCOM_Gallery/master/Gallery/.html/Default.readcom.html_Images/Image1.png)
 
 
