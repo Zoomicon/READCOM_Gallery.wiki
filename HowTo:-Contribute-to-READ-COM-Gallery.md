@@ -14,7 +14,7 @@
 
     ![image](https://user-images.githubusercontent.com/3461504/181377947-89294271-c120-4f70-999a-ba7019fff560.png)
 
-4) Visit your forked READCOM_Gallery repository page (the url will be in this form: https://github.com/<username>/READCOM_Gallery)
+4) Visit your forked READCOM_Gallery repository page (the url will be in this form: https://github.com/YOUR_USERNAME_HERE/READCOM_Gallery)
 
 5) You can rename (also used to move things around, which will create "folders" as needed), delete and add files to your forked repository directly from the web interface
 
